@@ -1,0 +1,18 @@
+# Entornos virtuales
+env/
+venv/
+.venv/
+
+# Variables de entorno (¡CRÍTICO! Protege tus API Keys)
+.env
+
+# Base de datos vectorial local
+qdrant_db/
+
+# Carpeta de documentos (para no subir PDFs confidenciales de empresas)
+documentos/
+
+# Caché de Python y del sistema
+__pycache__/
+*.pyc
+.DS_Store
